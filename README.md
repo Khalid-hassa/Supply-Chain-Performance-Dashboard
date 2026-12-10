@@ -3,7 +3,6 @@
 **An end-to-end Power BI project that connects delivery, stock, waste, and returns to revenue and profit for a food and beverage supply chain.**
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-PBIP%20project-F2C811?logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-54%20measures-3B2A4A)
 ![Power Query](https://img.shields.io/badge/Power%20Query-ETL-E6338A)
 ![Excel](https://img.shields.io/badge/Source-Excel-217346?logo=microsoftexcel&logoColor=white)
 ![Status](https://img.shields.io/badge/status-complete-brightgreen)
