@@ -7,7 +7,7 @@
 ![Excel](https://img.shields.io/badge/Source-Excel-217346?logo=microsoftexcel&logoColor=white)
 ![Status](https://img.shields.io/badge/status-complete-brightgreen)
 
-Built for the **ZoomCharts 4U Report Challenge (May 2026)**.
+Built for the **ZoomCharts 4U Report Challenge (May 2026)**. [View the live dashboard]([https://your-live-dashboard-url](https://app.powerbi.com/view?r=eyJrIjoiZDcxOGZiMDItNjIyMS00NGYzLTg1MDQtZDgzMGIxNzBmMTY3IiwidCI6IjA0MzhhZTg4LWY4OTgtNDEyZS1hNDQ2LWM3Y2ZjY2E5Zjk0MSJ9))
 
 ## Table of contents
 - [Overview](#overview)
